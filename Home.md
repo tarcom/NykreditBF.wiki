@@ -1,4 +1,4 @@
-Welcome to the Nykredit Bordfodbold App Wiki.
+# Welcome to the Nykredit Bordfodbold App Wiki.
 
 Updated wiki 2016-10-15.
 
