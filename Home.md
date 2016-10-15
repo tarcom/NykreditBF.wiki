@@ -1,8 +1,11 @@
 Welcome to the Nykredit Bordfodbold App Wiki.
 
 Updated wiki 2016-10-15.
-This wiki explains how to get this app started and how to develop on windows systems (almost same on linux). It is now possible to start the app and make it ready for deployment (make the .war file) using maven, as “someone just keeps complaining that the ‘old’ method was too…complicated”… 
+
+This wiki explains how to get this app started and how to develop on windows systems (almost same on linux). It is now possible to start the app and make it ready for deployment (make the .war file) using maven, as “someone just keeps complaining that the ‘old’ method was too…complicated”… :)
+
 The latest commit restructures to correctly maven file structure, and is now using the light weight application server Jetty to easily compile and run the app directly from maven. 
+
 You should now be able to clone the github (git) project to your machine, write “mvn package” and “mvn jetty:run” (and “mvn jetty:run-war”) and youre good to go.
 
 In order to start development on the app, use intelliJ (community edition now works well) or eclipse. Build using maven, or setup youre IDE to build using maven.
