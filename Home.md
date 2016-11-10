@@ -43,7 +43,7 @@ Here's how you get started:
 
 •	goto http://localhost/phpmyadmin/
 
-•	create db: nykreditbf
+•	create db: NykreditBF (I think it is case sensitive)
 
 •	import DB from /sql/nykreditbf.sql
 
