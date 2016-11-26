@@ -1,8 +1,12 @@
 # Welcome to the Nykredit Bordfodbold App Wiki.
 
 Jenkins here: http://52.25.185.72:8081/
+
 BF app deployed here: http://52.25.185.72:8080/bf/
+
 phpMyAdmin here: http://52.25.185.72/phpmyadmin/
+
+
 
 Updated wiki 2016-10-15.
 
