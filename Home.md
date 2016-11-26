@@ -1,5 +1,9 @@
 # Welcome to the Nykredit Bordfodbold App Wiki.
 
+Jenkins here: http://52.25.185.72:8081/
+BF app deployed here: http://52.25.185.72:8080/bf/
+phpMyAdmin here: http://52.25.185.72/phpmyadmin/
+
 Updated wiki 2016-10-15.
 
 This wiki explains how to get this app started and how to develop on windows systems (almost same on linux). It is now possible to start the app and make it ready for deployment (make the .war file) using maven, as “someone just keeps complaining that the ‘old’ method was too…complicated”… :)
