@@ -1,12 +1,14 @@
 # Welcome to the Nykredit Bordfodbold App Wiki.
 
-Jenkins here: http://52.25.185.72:8081/
+Jenkins here: http://35.164.183.35:8081/ (use user nykredit/nykredit)
 
-BF app deployed here: http://52.25.185.72:8080/bf/
+BF app deployed here: http://35.164.183.35:8080/bf/
 
-phpMyAdmin here: http://52.25.185.72/phpmyadmin/
+phpMyAdmin here: http://35.164.183.35/phpmyadmin/
 
+Daniels TableSoccerREST: http://35.164.183.35:5050/api
 
+--
 
 Updated wiki 2016-10-15.
 
